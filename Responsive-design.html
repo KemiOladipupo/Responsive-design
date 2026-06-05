@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Design</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body class="w-full h-full bg-white mx-auto">
+    <nav
+      class="flex items-center justify-between pt-5 pb-6 md:pt-[30px] lg:pt-[30px] px-[20px] md:px-[60px] lg:px-[135px]"
+    >
+      <div class="flex items-center">
+        <img src="./images/logo.svg" class="block w-[60px] h-[60px]" />
+      </div>
+      <div class="flex items-center">
+        <img src="./images/hamburger.svg" class="block w-[30px] h-[30px]" />
+      </div>
+    </nav>
+    <section
+      class="hero-section flex flex-col md:flex-row bg-[#E9F4FF] h-[493px] md:h-[334px] lg:h-[623px] w-full items-center"
+    >
+      <div
+        class="flex justify-center items-center flex-col text-center pt-[40px] md:pt-[57px] md:items-start px-[20px] md:px-[60px] lg:px-[135px]"
+      >
+        <h2
+          class="max-w-2xl text-2xl md:text-[32px] lg:text-[54px] font-bold leading-tight text-center md:text-start"
+        >
+          Crafting Visual Stories:
+          <span class="block">
+            Unleashing Creative
+            <br class="hidden md:block" />
+            Essence
+          </span>
+        </h2>
+        <button
+          class="mt-[20px] md:mt-[30px] lg:mt-[40px] flex items-center bg-[#4361EE] rounded-md text-white text-lg md:text-xl px-[34px] py-[16px] gap-2 md:gap-[6px]"
+        >
+          Let's talk<img src="./images/arrow-right.svg" />
+        </button>
+      </div>
+      <div class="px-[44px] pt-[44px] md:pt-[57px]">
+        <div class="absolute -mt-5 md:-mt-8 -ml-4 md:-ml-3 mx-[29px]">
+          <img src="./images/dot.svg" />
+        </div>
+        <div class="overflow-hidden rounded-2xl relative">
+          <img src="./images/hero-image.svg" class="object-cover" />
+        </div>
+      </div>
+    </section>
+    <main>
+      <!-- about -->
+      <section
+        class="about-us flex flex-col px-[20px] md:px-[60px] lg:px-[135px] mt-[97px]"
+      >
+        <div>
+          <!-- elevate -->
+          <h2
+            class="font-bold text-2xl md:text-3xl lg:text-5xl leading-[1.5] text-center text-[#1A2630]"
+          >
+            Elevate Your Brand Identity
+          </h2>
+          <p
+            class="flex justify-center items-center text-center mt-[30px] leading-[2] font-normal text-base md:text-lg lg:text-xl lg:leading-[1.6] text-[#1A2630]"
+          >
+            Unlock the true potential of your brand. Our passionate team of
+            creative experts is committed to delivering innovative and
+            tailor-made solutions that elevate your brand to new heights.
+          </p>
+        </div>
+        <div
+          class="flex flex-col gap-[30px] lg:flex-row lg:gap-[56px] mt-[30px]"
+        >
+          <div
+            class="relative overflow-hidden w-full flex justify-center items-center lg:w-1/2 h-auto"
+          >
+            <!-- elevate img -->
+            <img
+              src="./images/Img left.svg"
+              alt="elevate your brand"
+              class="w-[335px] h-[311px] md:w-[300px] md:h-[300px] place-self-start lg:place-self-center"
+            />
+          </div>
+          <div class="w-full mt-[30px] lg:w-1/2">
+            <p
+              class="text-center mt-[16px] leading-[1.7] font-normal text-base lg:text-xl lg:leading-[1.6] md:text-start text-[#4F5863]"
+            >
+              We believe that a strong brand is the cornerstone of every
+              successful business. We are a passionate team of branding experts
+              dedicated to helping businesses like yours create a unique and
+              compelling brand identity.
+            </p>
+            <p
+              class="text-center mt-[16px] leading-[1.7] font-normal text-base lg:text-xl lg:leading-[1.6] md:text-start text-[#4F5863]"
+            >
+              With our extensive experience and deep understanding of brand
+              strategy, design, and storytelling, we collaborate closely with
+              our clients to craft brand experiences that resonate with their
+              target audience. Our goal is to create brands that not only
+              capture attention but also foster trust, loyalty, and recognition.
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- our services -->
+      <section
+        class="our-services bg-[#E9F4FF] flex flex-col px-[20px] md:px-[60px] lg:px-[135px] mt-[97px] text-center justify-center h-full"
+      >
+        <div class="mt-[50px]">
+          <h2 class="font-bold text-xl md:text-3xl xl:text-5xl">
+            Our Services
+          </h2>
+        </div>
+        <div
+          class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[20px] lg:gap-[30px] mt-[40px]"
+        >
+          <!-- CARD 1 -->
+          <div
+            class="relative bg-cover bg-center bg-no-repeat rounded-xl overflow-hidden h-[161px] md:h-[320px] p-4 text-white hover:scale-105 transition duration-300"
+          >
+            <img
+              src="./images/uiux.jpg"
+              class="absolute inset-0 w-full h-full object-cover"
+            />
+
+            <div class="absolute inset-0 bg-black/60"></div>
+
+            <!-- content -->
+            <div class="relative z-10 flex flex-col justify-end h-full gap-2">
+              <div class="flex items-center gap-[10px]">
+                <div
+                  class="w-[24px] h-[24px] md:w-[36px] md:h-[36px] bg-[#E9F4FF] rounded-sm flex items-center justify-center flex-shrink-0"
+                >
+                  <img
+                    src="./images/pen-tool-2.svg"
+                    class="w-[16px] h-[16px] md:w-[24px] md:h-[24px] object-contain"
+                  />
+                </div>
+
+                <h2
+                  class="text-base md:text-lg font-bold whitespace-nowrap leading-tight"
+                >
+                  Logo Design
+                </h2>
+              </div>
+              <a
+                href="#"
+                class="flex items-center gap-2 text-sm md:text-md xl:text-lg font-normal hover:underline whitespace-nowrap"
+              >
+                Request a quote
+                <img
+                  src="./images/arrow-right.svg"
+                  class="w-[14px] h-[14px] md:w-[20px] md:h-[20px] mt-[4px]"
+                />
+              </a>
+            </div>
+          </div>
+
+          <!-- CARD 2 -->
+          <div
+            class="relative bg-cover bg-center bg-no-repeat rounded-xl overflow-hidden h-[161px] md:h-[320px] p-4 text-white hover:scale-105 transition duration-300"
+          >
+            <img
+              src="./images/uiux.jpg"
+              class="absolute inset-0 w-full h-full object-cover md:hidden"
+            />
+            <img
+              src="./images/development.jpg"
+              class="absolute inset-0 w-full h-full object-cover hidden md:block"
+            />
+            <div class="absolute inset-0 bg-black/60"></div>
+
+            <!-- content -->
+            <div class="relative z-10 flex flex-col justify-end h-full gap-2">
+              <div class="flex items-center gap-[10px] md:gap-[20px]">
+                <div
+                  class="w-[24px] h-[24px] md:w-[36px] md:h-[36px] bg-[#E9F4FF] rounded-sm flex items-center justify-center flex-shrink-0"
+                >
+                  <img
+                    src="./images/scroll.svg"
+                    class="w-[16px] h-[16px] md:w-[24px] md:h-[24px] object-contain"
+                  />
+                </div>
+
+                <h2
+                  class="text-base md:text-lg font-bold whitespace-nowrap leading-tight"
+                >
+                  Development
+                </h2>
+              </div>
+              <a
+                href="#"
+                class="flex items-center gap-2 text-sm md:text-md xl:text-lg font-normal hover:underline whitespace-nowrap"
+              >
+                Request a quote
+                <img
+                  src="./images/arrow-right.svg"
+                  class="w-[14px] h-[14px] md:w-[20px] md:h-[20px] mt-[4px]"
+                />
+              </a>
+            </div>
+          </div>
+
+          <!-- CARD 3 -->
+          <div
+            class="relative bg-cover bg-center bg-no-repeat rounded-xl overflow-hidden h-[161px] md:h-[320px] p-4 text-white hover:scale-105 transition duration-300"
+          >
+            <img
+              src="./images/uiux.jpg"
+              class="absolute inset-0 w-full h-full object-cover md:hidden"
+            />
+            <img
+              src="./images/uiux design.jpg"
+              class="absolute inset-0 w-full h-full object-cover hidden md:block"
+            />
+            <div class="absolute inset-0 bg-black/60"></div>
+
+            <!-- content -->
+            <div class="relative z-10 flex flex-col justify-end h-full gap-2">
+              <div class="flex items-center gap-[10px]">
+                <div
+                  class="w-[24px] h-[24px] md:w-[36px] md:h-[36px] bg-[#E9F4FF] rounded-sm flex items-center justify-center flex-shrink-0"
+                >
+                  <img
+                    src="./images/pen-tool-2.svg"
+                    class="md:hidden w-[16px] h-[16px] md:w-[24px] md:h-[24px] object-contain"
+                  />
+                  <img
+                    src="./images/ruler&pen.svg"
+                    class="hidden md:block w-[16px] h-[16px] md:w-[24px] md:h-[24px] object-contain"
+                  />
+                </div>
+
+                <h2
+                  class="text-base md:text-lg font-bold whitespace-nowrap leading-tight"
+                >
+                  Ui/Ux Design
+                </h2>
+              </div>
+              <a
+                href="#"
+                class="flex items-center gap-2 text-sm md:text-md xl:text-lg font-normal hover:underline whitespace-nowrap"
+              >
+                Request a quote
+                <img
+                  src="./images/arrow-right.svg"
+                  class="w-[14px] h-[14px] md:w-[20px] md:h-[20px] mt-[4px]"
+                />
+              </a>
+            </div>
+          </div>
+
+          <!-- CARD 4 -->
+          <div
+            class="relative bg-cover bg-center bg-no-repeat rounded-xl overflow-hidden h-[161px] md:h-[320px] p-4 text-white hover:scale-105 transition duration-300"
+          >
+            <img
+              src="./images/uiux.jpg"
+              class="absolute inset-0 w-full h-full object-cover md:hidden"
+            />
+            <img
+              src="./images/digital mktn.jpg"
+              class="absolute inset-0 w-full h-full object-cover hidden md:block"
+            />
+            <div class="absolute inset-0 bg-black/60"></div>
+
+            <!-- content -->
+            <div class="relative z-10 flex flex-col justify-end h-full gap-2">
+              <div class="flex items-center gap-[10px]">
+                <div
+                  class="w-[24px] h-[24px] md:w-[36px] md:h-[36px] bg-[#E9F4FF] rounded-sm flex items-center justify-center flex-shrink-0"
+                >
+                  <img
+                    src="./images/pen-tool-2.svg"
+                    class="md:hidden w-[16px] h-[16px] md:w-[24px] md:h-[24px] object-contain"
+                  />
+                  <img
+                    src="./images/monitor.svg"
+                    class="hidden md:block w-[16px] h-[16px] md:w-[24px] md:h-[24px] object-contain"
+                  />
+                </div>
+
+                <h2 class="text-base md:text-lg font-bold leading-tight">
+                  Digital Marketing
+                </h2>
+              </div>
+              <a
+                href="#"
+                class="flex items-center gap-2 text-sm md:text-md xl:text-lg font-normal hover:underline whitespace-nowrap"
+              >
+                Request a quote
+                <img
+                  src="./images/arrow-right.svg"
+                  class="w-[14px] h-[14px] md:w-[20px] md:h-[20px] mt-[4px]"
+                />
+              </a>
+            </div>
+          </div>
+          <!-- CARD 5 -->
+          <div
+            class="hidden lg:block relative bg-cover bg-center bg-no-repeat rounded-xl overflow-hidden h-[161px] md:h-[320px] p-4 text-white hover:scale-105 transition duration-300"
+          >
+            <img
+              src="./images/content.jpg"
+              class="absolute inset-0 w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-black/60"></div>
+
+            <!-- content -->
+            <div class="relative z-10 flex flex-col justify-end h-full gap-2">
+              <div class="flex items-center gap-[10px]">
+                <div
+                  class="w-[24px] h-[24px] md:w-[36px] md:h-[36px] bg-[#E9F4FF] rounded-sm flex items-center justify-center flex-shrink-0"
+                >
+                  <img
+                    src="./images/contentIcon.svg"
+                    class="w-[16px] h-[16px] md:w-[24px] md:h-[24px] object-contain"
+                  />
+                </div>
+
+                <h2 class="text-base md:text-lg font-bold leading-tight">
+                  Content Writing
+                </h2>
+              </div>
+              <a
+                href="#"
+                class="flex items-center gap-2 text-sm md:text-md xl:text-lg font-normal hover:underline whitespace-nowrap"
+              >
+                Request a quote
+                <img
+                  src="./images/arrow-right.svg"
+                  class="w-[14px] h-[14px] md:w-[20px] md:h-[20px] mt-[4px]"
+                />
+              </a>
+            </div>
+          </div>
+          <!-- CARD 6 -->
+          <div
+            class="hidden lg:block relative bg-cover bg-center bg-no-repeat rounded-xl overflow-hidden h-[161px] md:h-[320px] p-4 text-white hover:scale-105 transition duration-300"
+          >
+            <img
+              src="./images/email.jpg"
+              class="absolute inset-0 w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-black/60"></div>
+
+            <!-- content -->
+            <div class="relative z-10 flex flex-col justify-end h-full gap-2">
+              <div class="flex items-center gap-[10px]">
+                <div
+                  class="w-[24px] h-[24px] md:w-[36px] md:h-[36px] bg-[#E9F4FF] rounded-sm flex items-center justify-center flex-shrink-0"
+                >
+                  <img
+                    src="./images/emailIcon.svg"
+                    class="w-[16px] h-[16px] md:w-[24px] md:h-[24px] object-contain"
+                  />
+                </div>
+
+                <h2 class="text-base md:text-lg font-bold leading-tight">
+                  Email Marketing
+                </h2>
+              </div>
+              <a
+                href="#"
+                class="flex items-center gap-2 text-sm md:text-md xl:text-lg font-normal hover:underline whitespace-nowrap"
+              >
+                Request a quote
+                <img
+                  src="./images/arrow-right.svg"
+                  class="w-[14px] h-[14px] md:w-[20px] md:h-[20px] mt-[4px]"
+                />
+              </a>
+            </div>
+          </div>
+          <!-- CARD 7 -->
+          <div
+            class="hidden lg:block relative bg-cover bg-center bg-no-repeat rounded-xl overflow-hidden h-[161px] md:h-[320px] p-4 text-white hover:scale-105 transition duration-300"
+          >
+            <img
+              src="./images/motion.jpg"
+              class="absolute inset-0 w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-black/60"></div>
+
+            <!-- content -->
+            <div class="relative z-10 flex flex-col justify-end h-full gap-2">
+              <div class="flex items-center gap-[10px]">
+                <div
+                  class="w-[24px] h-[24px] md:w-[36px] md:h-[36px] bg-[#E9F4FF] rounded-sm flex items-center justify-center flex-shrink-0"
+                >
+                  <img
+                    src="./images/motionIcon.svg"
+                    class="w-[16px] h-[16px] md:w-[24px] md:h-[24px] object-contain"
+                  />
+                </div>
+
+                <h2 class="text-base md:text-lg font-bold leading-tight">
+                  Motion Design
+                </h2>
+              </div>
+              <a
+                href="#"
+                class="flex items-center gap-2 text-sm md:text-md xl:text-lg font-normal hover:underline whitespace-nowrap"
+              >
+                Request a quote
+                <img
+                  src="./images/arrow-right.svg"
+                  class="w-[14px] h-[14px] md:w-[20px] md:h-[20px] mt-[4px]"
+                />
+              </a>
+            </div>
+          </div>
+          <!-- CARD 8 -->
+          <div
+            class="hidden lg:block relative bg-cover bg-center bg-no-repeat rounded-xl overflow-hidden h-[161px] md:h-[320px] p-4 text-white hover:scale-105 transition duration-300"
+          >
+            <img
+              src="./images/print.jpg"
+              class="absolute inset-0 w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-black/60"></div>
+
+            <!-- content -->
+            <div class="relative z-10 flex flex-col justify-end h-full gap-2">
+              <div class="flex items-center gap-[10px]">
+                <div
+                  class="w-[24px] h-[24px] md:w-[36px] md:h-[36px] bg-[#E9F4FF] rounded-sm flex items-center justify-center flex-shrink-0"
+                >
+                  <img
+                    src="./images/printIcon.svg"
+                    class="w-[16px] h-[16px] md:w-[24px] md:h-[24px] object-contain"
+                  />
+                </div>
+
+                <h2 class="text-base md:text-lg font-bold leading-tight">
+                  Print Design
+                </h2>
+              </div>
+              <a
+                href="#"
+                class="flex items-center gap-2 text-sm md:text-md xl:text-lg font-normal hover:underline whitespace-nowrap"
+              >
+                Request a quote
+                <img
+                  src="./images/arrow-right.svg"
+                  class="w-[14px] h-[14px] md:w-[20px] md:h-[20px] mt-[4px]"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- button -->
+        <div
+          class="mt-[40px] mb-[40px] md:mt-[50px] md:mb-[60px] lg:mt-[60px] lg:mb-[80px]"
+        >
+          <button
+            class="lg:hidden flex bg-[#4361EE] rounded-md text-white text-lg md:text-xl px-[34px] py-[16px] gap-2 md:gap-[6px] w-[182px] items-center justify-center place-self-center whitespace-nowrap"
+          >
+            View more<img src="./images/arrow-right.svg" class="mt-[4px]" />
+          </button>
+          <button
+            class="hidden lg:flex bg-[#4361EE] rounded-md text-white text-lg md:text-xl px-[34px] py-[16px] gap-2 md:gap-[6px] w-[182px] lg:w-[231px] items-center justify-center place-self-center whitespace-nowrap"
+          >
+            Request a quote<img
+              src="./images/arrow-right.svg"
+              class="object-contain mt-[4px]"
+            />
+          </button>
+        </div>
+      </section>
+
+      <!-- why choose us -->
+      <section
+        class="why-us bg-white flex flex-col px-[20px] md:px-[60px] lg:px-[135px] text-center justify-center h-full"
+      >
+        <h2
+          class="font-bold text-xl md:text-3xl xl:text-5xl mt-[40px] md:mt-[100px] lg:[130px]"
+        >
+          Happy stories of our clients
+        </h2>
+
+        <div class="relative flex justify-between gap-[26px] items-center">
+          <!-- left arrow key -->
+          <div
+            class="rounded-full w-[50px] h-[50px] bg-[#E9F4FF] hidden md:flex justify-center items-center"
+          >
+            <img src="./images/arrow-less.svg" />
+          </div>
+
+          <!-- happy card -->
+          <div
+            class="flex flex-col lg:flex-row items-center justify-center gap-5 bg-[#F4F6FE] rounded-2xl p-[20px] w-full md:w-[482px] lg:w-[970px] h-full mt-[40px] lg:mt-[58px]"
+          >
+            <img
+              src="./images/happy.svg"
+              alt="happy-client"
+              class="w-[238px] h-[220px] md:w-[288px] md:h-[267px] mt-[40px] place-self-center"
+            />
+            <div
+              class="flex flex-col items-center lg:items-start mt-[40px] md:mt-[50px] lg:mt-0"
+            >
+              <div class="self center lg:self-start">
+                <img src="./images/quote.svg" class="w-8 h-8" />
+              </div>
+              <p
+                class="text-center lg:text-left text-lg leading-[1.7] text-[#4F5863] pt-6 md:mb-[40px]"
+              >
+                With our extensive experience and deep understanding of brand
+                strategy, design, and storytelling, we collaborate closely with
+                our clients to craft brand experiences that resonate with their
+                target audience. Our goal is to create brands that not only
+                capture attention but also foster trust, loyalty, and
+                recognition.
+              </p>
+            </div>
+          </div>
+
+          <!-- right arrow key -->
+          <div
+            class="rounded-full w-[50px] h-[50px] bg-[#E9F4FF] hidden md:flex justify-center items-center"
+          >
+            <img src="./images/arrow-greater.svg" />
+          </div>
+        </div>
+
+        <div class="flex place-self-center mt-[30px] gap-[10px] lg:mt[30px]">
+          <div
+            class="rounded-full w-[8px] h-[8px] bg-[#EDEFF9] lg:bg-[#1A2630]"
+          ></div>
+          <div
+            class="rounded-full w-[8px] h-[8px] bg-[#1A2630] lg:bg-[#EDEFF9]"
+          ></div>
+          <div class="rounded-full w-[8px] h-[8px] bg-[#EDEFF9]"></div>
+        </div>
+      </section>
+
+      <!-- contact us -->
+      <section class="contact-us mt-[70px] md:mt-[100px] lg:mt-[130px]">
+        <h2 class="font-bold text-xl md:text-3xl xl:text-5xl text-center">
+          Contact us Today
+        </h2>
+        <div
+          class="bg-[#E9F4FF] w-full h-[800px] md:h-[798px] lg:h-[568px] mt-[40px] md:mt-[50px] lg:mt-[75px] px-[20px] md:px-[60px] lg:px-[135px]"
+        >
+          <div
+            class="flex flex-col lg:flex-row lg:justify-between gap-8 lg:items-center"
+          >
+            <div
+              class="contact grid grid-cols-1 md:grid-cols-2 lg:grid-cols-1 gap-[30px] md:gap-[40px] mt-[40px] md:mt-[50px] lg:mt-[75px]"
+            >
+              <div class="flex items-start gap-3">
+                <!-- icon -->
+                <div
+                  class="bg-[#FFFFFF] w-[40px] h-[40px] rounded-md flex items-center justify-center flex-shrink-0"
+                >
+                  <img src="./images/location.svg" class="w-[20px] h-[20px]" />
+                </div>
+
+                <!-- text content -->
+                <div class="flex flex-col">
+                  <h5 class="text-xl md:text-2xl font-normal leading-tight">
+                    Office Address:
+                  </h5>
+
+                  <p class="text-md md:text-lg font-normal text-[#4F5863]">
+                    66 Road Broklyn Street, 600
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <!-- icon -->
+                <div
+                  class="bg-[#FFFFFF] w-[40px] h-[40px] rounded-md flex items-center justify-center flex-shrink-0"
+                >
+                  <img src="./images/call.svg" class="w-[20px] h-[20px]" />
+                </div>
+
+                <!-- text content -->
+                <div class="flex flex-col">
+                  <h5 class="text-xl md:text-2xl font-normal leading-tight">
+                    Contact No:
+                  </h5>
+
+                  <p class="text-md md:text-lg font-normal text-[#4F5863]">
+                    (509) 562-1912
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <!-- icon -->
+                <div
+                  class="bg-[#FFFFFF] w-[40px] h-[40px] rounded-md flex items-center justify-center flex-shrink-0"
+                >
+                  <img src="./images/location.svg" class="w-[20px] h-[20px]" />
+                </div>
+
+                <!-- text content -->
+                <div class="flex flex-col">
+                  <h5 class="text-xl md:text-2xl font-normal leading-tight">
+                    Email
+                  </h5>
+
+                  <p class="text-md md:text-lg font-normal text-[#4F5863]">
+                    contact@creativedesign.com
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-2xl shadow-md p-6 md:p-10 md: w-full max-w-[570px] place-self-center md:mt-[50px] lg:mt-[70px]"
+            >
+              <form>
+                <div class="flex flex-col gap-[18px]">
+                  <label for="name" class="text-base text-[#1A2630]">
+                    Name*
+                  </label>
+                  <input
+                    type="text"
+                    id="name"
+                    placeholder="Your name here"
+                    class="border border-[#E2E7ED] rounded-md p-2 text-base text-[#9AA5B3]"
+                  />
+                </div>
+                <div class="flex flex-col gap-[18px] mt-[20px]">
+                  <label for="email" class="text-base text-[#1A2630]">
+                    Email*
+                  </label>
+                  <input
+                    type="email"
+                    id="email"
+                    placeholder="Your email here"
+                    class="border border-[#E2E7ED] rounded-md p-2 text-base text-[#9AA5B3]"
+                  />
+                </div>
+                <div class="flex flex-col gap-[18px] mt-[20px]">
+                  <label for="company-name" class="text-base text-[#1A2630]">
+                    Company Name
+                  </label>
+                  <input
+                    type="text"
+                    id="company-name"
+                    placeholder="Company name"
+                    class="border border-[#E2E7ED] rounded-md p-2 text-base text-[#9AA5B3]"
+                  />
+                </div>
+                <div class="flex flex-col gap-[18px] mt-[20px]">
+                  <label for="phone-no" class="text-base text-[#1A2630]">
+                    Phone No*
+                  </label>
+                  <input
+                    type="text"
+                    id="phone-no"
+                    placeholder="Phone no"
+                    class="border border-[#E2E7ED] rounded-md p-2 text-base text-[#9AA5B3]"
+                  />
+                </div>
+                <button
+                  class="flex bg-[#4361EE] rounded-md text-white text-lg font-bold md:text-xl px-[34px] py-[16px] gap-2 md:gap-[6px] w-[182px] items-center justify-center place-self-center whitespace-nowrap mt-[30px] place-self-start"
+                >
+                  Submit<img src="./images/arrow-right.svg" />
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- stay Updated -->
+      <section class="stay-updated mt-[70px] md:mt-[100px] lg:mt-[130px]">
+        <!-- heading -->
+        <h2 class="font-bold text-xl md:text-3xl xl:text-5xl text-center">
+          Stay Updated with Blogs
+        </h2>
+
+        <!-- cards -->
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[30px] md:gap-[20px] lg:gap-[30px] mt-[40px] md:mt-[50px] lg:mt-[77px] px-[20px] md:px-[60px] lg:px-[135px]"
+        >
+          <!-- CARD 1 -->
+          <div class="rounded-xl overflow-hidden bg-[#E9F4FF]">
+            <img
+              src="./images/stay-updated.jpg"
+              class="w-full h-[210px] object-cover"
+            />
+
+            <div class="p-[20px]">
+              <h5 class="font-normal leading-[1.5] text-xl text-[#1A2630]">
+                Basic rule of running web agency business
+              </h5>
+
+              <a
+                href="#"
+                class="flex items-center gap-2 text-[#4361EE] text-base mt-[20px]"
+              >
+                Read more
+
+                <img src="./images/arrow-right.svg" class="mt-[4px]" />
+              </a>
+            </div>
+          </div>
+
+          <!-- CARD 2 -->
+          <div class="rounded-xl overflow-hidden bg-[#E9F4FF]">
+            <img
+              src="./images/stay-updated2.jpg"
+              class="w-full h-[210px] object-cover"
+            />
+
+            <div class="p-[20px]">
+              <h5 class="font-normal leading-[1.5] text-xl text-[#1A2630]">
+                Basic rule of running web agency business
+              </h5>
+
+              <a
+                href="#"
+                class="flex items-center gap-2 text-[#4361EE] text-base mt-[20px]"
+              >
+                Read more
+
+                <img src="./images/arrow-right.svg" class="mt-[4px]" />
+              </a>
+            </div>
+          </div>
+
+          <!-- CARD 3 -->
+          <div class="hidden lg:block rounded-xl overflow-hidden bg-[#E9F4FF]">
+            <img
+              src="./images/updated.png"
+              class="w-full h-[210px] object-cover"
+            />
+
+            <div class="p-[20px]">
+              <h5 class="font-normal leading-[1.5] text-xl text-[#1A2630]">
+                Basic rule of running web agency business
+              </h5>
+
+              <a
+                href="#"
+                class="flex items-center gap-2 text-[#4361EE] text-base mt-[20px]"
+              >
+                Read more
+
+                <img src="./images/arrow-right.svg" class="mt-[4px]" />
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- button -->
+        <div class="mt-[40px] md:mt-[50px] lg:mt-[60px] flex justify-center">
+          <button
+            class="flex items-center justify-center gap-2 bg-[#4361EE] rounded-md text-white text-lg md:text-xl px-[34px] py-[16px] w-[182px] whitespace-nowrap"
+          >
+            View more
+
+            <img src="./images/arrow-right.svg" class="mt-[4px]" />
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-[#03071B] mt-[70px] md:mt-[100px] lg:mt-[130px]">
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-[40px] px-[20px] py-[50px] md:px-[60px] lg:px-[135px]"
+      >
+        <!-- logo and social media icons-->
+        <div
+          class="flex flex-row md:flex-col items-center md:items-start gap-[30px] order-first lg:order-first"
+        >
+          <img src="./images/logo.svg" class="w-[62px] h-[62px]" />
+
+          <div class="flex gap-[18px]">
+            <a href="#"
+              ><img src="./images/dribble-logo.svg" class="w-[24px] h-[24px]"
+            /></a>
+            <a href="#"
+              ><img src="./images/behance.svg" class="w-[24px] h-[24px]"
+            /></a>
+            <a href="#"
+              ><img src="./images/instagram.svg" class="w-[24px] h-[24px]"
+            /></a>
+            <a href="#"
+              ><img src="./images/linkedin.svg" class="w-[24px] h-[24px]"
+            /></a>
+          </div>
+        </div>
+
+        <!-- Subscribe -->
+        <div class="flex flex-col gap-[18px] order-second lg:order-last">
+          <h2 class="text-xl font-bold text-[#F5F5F5] whitespace-nowrap">
+            Subscribe to our Newsletter
+          </h2>
+
+          <form class="flex flex-col">
+            <label for="email" class="font-normal text-base text-[#F5F5F5]"> Email* </label>
+
+            <input
+            id="email"
+              type="email"
+              placeholder="Enter your email"
+              class="border border-[#7B7C82] rounded-md p-4 w-full max-w-[370px] mt-[18px] bg-transparent text-white outline-none"
+            />
+
+            <p
+              class="text-xs whitespace-nowrap font-normal mt-4 text-[#F5F5F5]"
+            >
+              By subscribing you agree to our
+              <a href="#" class="underline"> Terms & Conditions </a>
+            </p>
+
+            <button
+              class="flex items-center justify-center gap-2 bg-[#4361EE] rounded-md text-white text-lg md:text-xl font-bold px-[26px] py-[13px] w-[182px] max-w-[150px] whitespace-nowrap mt-[20px]"
+            >
+              <span>Subscribe</span>
+
+              <img src="./images/arrow-right.svg" class="mt-[4px]" />
+            </button>
+          </form>
+        </div>
+
+        <!-- Contacts -->
+        <div>
+          <h2
+            class="font-bold text-xl mb-[20px] text-[#F5F5F5] order-third lg:order-second"
+          >
+            Contact
+          </h2>
+
+          <div class="flex flex-col gap-[30px]">
+            <!-- address -->
+            <div class="flex items-start gap-[10px]">
+              <img src="./images/location.svg" class="w-[20px] h-[20px] mt-1" />
+              
+
+              <p class="text-base lg:text-lg font-normal text-[#F5F5F5]">
+                66 Road Broklyn Street, 600
+              </p>
+            </div>
+
+            <!-- phone -->
+            <div class="flex items-start gap-[10px]">
+              <img src="./images/call.svg" class="w-[20px] h-[20px] mt-1" />
+
+              <p class="text-base lg:text-lg font-normal text-[#F5F5F5]">
+                (509) 562-1912
+              </p>
+            </div>
+
+            <!-- email -->
+            <div class="flex items-start gap-[10px]">
+              <img
+                src="./images/emailIcon.svg"
+                class="w-[20px] h-[20px] mt-1"
+              />
+
+              <p
+                class="text-base lg:text-lg font-normal text-[#F5F5F5] whitespace-nowrap"
+              >
+                contact@creativedesign.com
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- EXPLORE -->
+        <div>
+          <h2
+            class="font-bold text-xl mb-[20px] text-[#F5F5F5] order-fourth lg:order-third"
+          >
+            Explore
+          </h2>
+
+          <ul class="flex flex-col gap-[16px] text-[#F5F5F5]">
+            <li>
+              <a href="#"> About </a>
+            </li>
+
+            <li>
+              <a href="#"> Our Team </a>
+            </li>
+
+            <li>
+              <a href="#"> Shop </a>
+            </li>
+
+            <li>
+              <a href="#"> Career </a>
+            </li>
+
+            <li>
+              <a href="#"> Blog </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="flex justify-center">
+        <p class="text-white font-sm font-normal mt-[30px] mb-[20px]">
+          © 2023 Creative Design Agency, All Rights Reserved
+        </p>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="./assignment.js"></script>
+  </body>
+</html>
